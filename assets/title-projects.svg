@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="things i&#x27;ve built">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff5c9a"/><stop offset="1" stop-color="#ff5c9a" stop-opacity="0"/></linearGradient></defs>
+<g font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">
+  <text x="4" y="44" font-size="26" font-weight="700" fill="#ff5c9a">#</text>
+  <text x="30" y="44" font-size="26" font-weight="700" fill="#8b84ad">things i&#x27;ve built</text>
+  <rect x="4" y="58" height="3" rx="1.5" width="420" fill="url(#g)">
+    <animate attributeName="width" values="0;420;420" keyTimes="0;.25;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="996" y="44" text-anchor="end" font-size="14" fill="#6f6894">/* projects */</text>
+</g>
+</svg>

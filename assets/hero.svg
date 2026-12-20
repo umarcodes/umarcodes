@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Umar Taufiq — multimedia and web developer">
+<defs>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".07"/>
+  </pattern>
+  <clipPath id="frame"><rect width="1000" height="360" rx="22"/></clipPath>
+  <linearGradient id="name" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox" spreadMethod="repeat">
+    <stop offset="0" stop-color="#ff5c9a"/><stop offset=".35" stop-color="#ffc24b"/>
+    <stop offset=".7" stop-color="#3ee0f0"/><stop offset="1" stop-color="#ff5c9a"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="l0"><rect x="546" y="109" height="26" width="79"><animate attributeName="width" values="0;0;79;79;0" keyTimes="0;0.0375;0.0572;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l1"><rect x="546" y="136" height="26" width="285"><animate attributeName="width" values="0;0;285;285;0" keyTimes="0;0.0684;0.1500;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l2"><rect x="546" y="163" height="26" width="248"><animate attributeName="width" values="0;0;248;248;0" keyTimes="0;0.1613;0.2316;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l3"><rect x="546" y="190" height="26" width="313"><animate attributeName="width" values="0;0;313;313;0" keyTimes="0;0.2428;0.3328;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l4"><rect x="546" y="217" height="26" width="220"><animate attributeName="width" values="0;0;220;220;0" keyTimes="0;0.3441;0.4059;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l5"><rect x="546" y="244" height="26" width="192"><animate attributeName="width" values="0;0;192;192;0" keyTimes="0;0.4172;0.4706;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l6"><rect x="546" y="271" height="26" width="23"><animate attributeName="width" values="0;0;23;23;0" keyTimes="0;0.4819;0.4975;0.93;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="360" fill="#0f0c1d"/>
+    <g filter="url(#blur)" opacity=".55">
+      <circle r="140" fill="#ff5c9a">
+        <animate attributeName="cx" values="120.0;300.0;120.0" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="72.0;288.0;72.0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="160" fill="#a78bfa">
+        <animate attributeName="cx" values="850.0;600.0;850.0" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="324.0;54.0;324.0" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="110" fill="#3ee0f0" opacity=".7">
+        <animate attributeName="cx" values="500.0;700.0;500.0" dur="22s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="180.0;36.0;180.0" dur="15s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <rect width="1000" height="360" fill="url(#dots)"/>
+  </g>
+  <rect x=".5" y=".5" width="999" height="359" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+
+<!-- left: intro -->
+<g font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif">
+  <text x="56" y="98" fill="#9a93bd" font-size="20" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">&lt;hello world /&gt; I'm</text>
+  <text x="50" y="196" font-size="112" font-weight="800" letter-spacing="-4" fill="url(#name)">Umar</text>
+  <text x="56" y="240" fill="#ece8ff" font-size="23" font-weight="600">Multimedia &amp; Web Developer</text>
+  <text x="56" y="272" fill="#9a93bd" font-size="17">Efficient builds, fancy CSS, tiny details.</text>
+  <g transform="translate(56 300)" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace" font-size="14">
+    <rect width="104" height="30" rx="15" fill="#ff5c9a" fill-opacity=".14" stroke="#ff5c9a" stroke-opacity=".5"/>
+    <text x="52" y="20" text-anchor="middle" fill="#ff5c9a">umar.app</text>
+    <rect x="116" width="120" height="30" rx="15" fill="#3ee0f0" fill-opacity=".12" stroke="#3ee0f0" stroke-opacity=".45"/>
+    <text x="176" y="20" text-anchor="middle" fill="#3ee0f0">@umarcodes</text>
+  </g>
+</g>
+
+<!-- right: editor -->
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+  <rect x="500" y="44" width="452" height="272" rx="16" fill="#17132b" fill-opacity=".92" stroke="#2b2548"/>
+  <path d="M500 60a16 16 0 0 1 16-16h420a16 16 0 0 1 16 16v20H500z" fill="#1e1937"/>
+  <circle cx="524" cy="62" r="6" fill="#ff5f57"/><circle cx="544" cy="62" r="6" fill="#febc2e"/><circle cx="564" cy="62" r="6" fill="#28c840"/>
+  <text x="726" y="67" text-anchor="middle" fill="#9a93bd" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace" font-size="13">umar.css</text>
+  <g font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace" font-size="16"><text x="526" y="128" text-anchor="end" fill="#4b4470">1</text><text x="526" y="155" text-anchor="end" fill="#4b4470">2</text><text x="526" y="182" text-anchor="end" fill="#4b4470">3</text><text x="526" y="209" text-anchor="end" fill="#4b4470">4</text><text x="526" y="236" text-anchor="end" fill="#4b4470">5</text><text x="526" y="263" text-anchor="end" fill="#4b4470">6</text><text x="526" y="290" text-anchor="end" fill="#4b4470">7</text><text x="548" y="128" clip-path="url(#l0)" xml:space="preserve"><tspan fill="#ff5c9a">.umar</tspan><tspan fill="#9a93bd"> {</tspan></text><text x="548" y="155" clip-path="url(#l1)" xml:space="preserve"><tspan fill="#3ee0f0">  role</tspan><tspan fill="#9a93bd">: </tspan><tspan fill="#ffc24b">multimedia + web dev</tspan><tspan fill="#9a93bd">;</tspan></text><text x="548" y="182" clip-path="url(#l2)" xml:space="preserve"><tspan fill="#3ee0f0">  loves</tspan><tspan fill="#9a93bd">: </tspan><tspan fill="#ffc24b">css, efficiency</tspan><tspan fill="#9a93bd">;</tspan></text><text x="548" y="209" clip-path="url(#l3)" xml:space="preserve"><tspan fill="#3ee0f0">  stack</tspan><tspan fill="#9a93bd">: </tspan><tspan fill="#ffc24b">vue, astro, ts, kotlin</tspan><tspan fill="#9a93bd">;</tspan></text><text x="548" y="236" clip-path="url(#l4)" xml:space="preserve"><tspan fill="#3ee0f0">  details</tspan><tspan fill="#9a93bd">: </tspan><tspan fill="#ff5c9a">!important</tspan><tspan fill="#9a93bd">;</tspan></text><text x="548" y="263" clip-path="url(#l5)" xml:space="preserve"><tspan fill="#3ee0f0">  status</tspan><tspan fill="#9a93bd">: </tspan><tspan fill="#ffc24b">building</tspan><tspan fill="#9a93bd">;</tspan></text><text x="548" y="290" clip-path="url(#l6)" xml:space="preserve"><tspan fill="#9a93bd">}</tspan></text></g>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="150" viewBox="0 0 488 150" role="img" aria-label="Flexbox Video BG: A video as a responsive full-page background, laid out with flexbox.">
+<defs>
+  <clipPath id="c"><rect width="488" height="150" rx="18"/></clipPath>
+  <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx="0" cy="0" r="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="488" height="150" fill="#17132b"/>
+  <circle cx="40" cy="30" r="200" fill="url(#glow)"/>
+  <rect y="0" width="160" height="150" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-300;700;700" keyTimes="0;.35;1" dur="7s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="5" height="150" fill="#a78bfa"/>
+</g>
+<rect x=".5" y=".5" width="487" height="149" rx="17.5" fill="none" stroke="#2b2548"/>
+<g font-family="-apple-system, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif">
+  <rect x="26" y="26" width="52" height="52" rx="14" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/>
+  <text x="52" y="61" text-anchor="middle" font-size="24" font-weight="800" fill="#a78bfa" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">▶</text>
+  <text x="96" y="50" fill="#ece8ff" font-size="21" font-weight="700">Flexbox Video BG</text>
+  <text x="462" y="50" text-anchor="end" fill="#a78bfa" font-size="20">↗</text>
+  <text x="96" y="78" fill="#9a93bd" font-size="14.5">A video as a responsive full-page background, laid</text><text x="96" y="99" fill="#9a93bd" font-size="14.5">out with flexbox.</text>
+  <circle cx="102" cy="128" r="5.5" fill="#663399"/>
+  <text x="114" y="133" fill="#c9c3e6" font-size="13.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">CSS</text>
+</g>
+</svg>

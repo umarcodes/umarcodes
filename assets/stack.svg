@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="128" viewBox="0 0 1000 128" role="img" aria-label="Stack: HTML, CSS, JavaScript, TypeScript, Vue, Astro, Tailwind, Node.js, PHP, C#, Kotlin, Linux + nginx">
+<g transform="translate(0 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.000;0.080;1" dur="4s" fill="freeze"/>
+  <rect width="90" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#e34c26"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="0.00s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">HTML</text>
+</g><g transform="translate(102 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.030;0.110;1" dur="4s" fill="freeze"/>
+  <rect width="80" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#663399"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="0.36s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">CSS</text>
+</g><g transform="translate(194 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.060;0.140;1" dur="4s" fill="freeze"/>
+  <rect width="146" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#f1e05a"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="0.72s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">JavaScript</text>
+</g><g transform="translate(352 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.090;0.170;1" dur="4s" fill="freeze"/>
+  <rect width="146" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#3178c6"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="1.08s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">TypeScript</text>
+</g><g transform="translate(510 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.120;0.200;1" dur="4s" fill="freeze"/>
+  <rect width="80" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#41b883"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="1.44s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">Vue</text>
+</g><g transform="translate(602 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.150;0.230;1" dur="4s" fill="freeze"/>
+  <rect width="99" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#ff5d01"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="1.80s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">Astro</text>
+</g><g transform="translate(713 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.180;0.260;1" dur="4s" fill="freeze"/>
+  <rect width="127" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#38bdf8"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="2.16s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">Tailwind</text>
+</g><g transform="translate(852 8)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.210;0.290;1" dur="4s" fill="freeze"/>
+  <rect width="118" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#5fa04e"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="2.52s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">Node.js</text>
+</g><g transform="translate(0 68)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.240;0.320;1" dur="4s" fill="freeze"/>
+  <rect width="80" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#777bb4"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="2.88s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">PHP</text>
+</g><g transform="translate(92 68)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.270;0.350;1" dur="4s" fill="freeze"/>
+  <rect width="71" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#9b4f96"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="3.24s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">C#</text>
+</g><g transform="translate(175 68)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.300;0.380;1" dur="4s" fill="freeze"/>
+  <rect width="108" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#a97bff"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="3.60s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">Kotlin</text>
+</g><g transform="translate(295 68)">
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.330;0.410;1" dur="4s" fill="freeze"/>
+  <rect width="174" height="44" rx="22" fill="#17132b" stroke="#2b2548"/>
+  <circle cx="22" cy="22" r="6" fill="#f5f5f5"><animate attributeName="r" values="6;8;6" dur="2.4s" begin="3.96s" repeatCount="indefinite"/></circle>
+  <text x="38" y="28" fill="#ece8ff" font-size="15.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">Linux + nginx</text>
+</g>
+</svg>

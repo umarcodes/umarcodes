@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="currently">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffc24b"/><stop offset="1" stop-color="#ffc24b" stop-opacity="0"/></linearGradient></defs>
+<g font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, Menlo, monospace">
+  <text x="4" y="44" font-size="26" font-weight="700" fill="#ffc24b">#</text>
+  <text x="30" y="44" font-size="26" font-weight="700" fill="#8b84ad">currently</text>
+  <rect x="4" y="58" height="3" rx="1.5" width="420" fill="url(#g)">
+    <animate attributeName="width" values="0;420;420" keyTimes="0;.25;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="996" y="44" text-anchor="end" font-size="14" fill="#6f6894">/* now */</text>
+</g>
+</svg>
