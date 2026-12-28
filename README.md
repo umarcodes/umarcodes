@@ -11,7 +11,6 @@ I'm a multimedia and web developer who likes efficient solutions, useful tools, 
 
 <p align="center">
   <a href="https://github.com/umarcodes/linkdrop"><img src="assets/projects/linkdrop.svg" width="49%" alt="Linkdrop"></a>
-  <a href="https://github.com/umarcodes/countries"><img src="assets/projects/countries.svg" width="49%" alt="Countries"></a>
   <a href="https://github.com/umarcodes/web-basics-tutorials"><img src="assets/projects/web-basics-tutorials.svg" width="49%" alt="Web Basics"></a>
   <a href="https://github.com/umarcodes/flexbox-video-background"><img src="assets/projects/flexbox-video-background.svg" width="49%" alt="Flexbox Video Background"></a>
 </p>
