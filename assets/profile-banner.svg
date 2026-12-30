@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">Umar Taufiq | Web Developer &amp; Designer</title>
+  <desc id="desc">Responsive websites, thoughtful interfaces and open source.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100d20"/><stop offset="1" stop-color="#20183d"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#ff5c9a"/><stop offset=".53" stop-color="#ffc24b"/><stop offset="1" stop-color="#3ee0f0"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".20"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8881aa" opacity=".18"/></pattern>
+    <clipPath id="crop"><rect width="1000" height="320" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#crop)">
+    <rect width="1000" height="320" fill="url(#bg)"/>
+    <circle cx="850" cy="90" r="330" fill="url(#halo)"/>
+    <rect width="1000" height="320" fill="url(#dots)"/>
+    <rect x="0" y="0" width="1000" height="6" fill="url(#line)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="48" y="65" font-size="19" font-family="monospace" fill="#3ee0f0">&lt;hello world /&gt;</text>
+      <text x="48" y="147" font-size="69" font-weight="800" letter-spacing="-2" fill="#f6f2ff">Umar Taufiq</text>
+      <text x="50" y="194" font-size="30" font-weight="600" fill="#ff8cba">Web Developer &amp; Designer</text>
+      <text x="50" y="237" font-size="20" fill="#d1c9e8">Responsive websites. Thoughtful interfaces. Open source.</text>
+      <text x="50" y="284" font-size="18" fill="#a9a1c9" font-family="monospace">Manchester, UK  /  umar.app</text>
+    </g>
+    <g transform="translate(795 63)" fill="none">
+      <path d="M0 25 L39 3 L145 66 L145 191 L106 213 L0 150 Z" stroke="#a78bfa" stroke-width="1.5" opacity=".65"/>
+      <path d="M39 3 V117 L145 179 M0 25 L106 87 L145 66 M106 87 V213" stroke="#a78bfa" stroke-width="1.5" opacity=".65"/>
+      <path d="M36 91 L11 110 L36 129 M106 91 L131 110 L106 129 M84 85 L59 140" stroke="#3ee0f0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="39" cy="3" r="5" fill="#ff5c9a"/><circle cx="145" cy="66" r="5" fill="#ffc24b"/><circle cx="106" cy="213" r="5" fill="#3ee0f0"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="999" height="319" rx="21.5" fill="none" stroke="#594b7f"/>
+</svg>
